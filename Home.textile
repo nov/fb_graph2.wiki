@@ -3,7 +3,7 @@ h1. fb_graph2 Wiki
 h2. Debugging
 
 If you have any errors when using fb_graph2, debug actual Graph API response.
-By calling `FbGraph2.debug!` on top of your code, you'll see actual HTTP request & response in your console.
+By calling <code>FbGraph2.debug!</code> on top of your code, you'll see actual HTTP request & response in your console.
 
 ```ruby
 FbGraph2.debug!
@@ -42,7 +42,7 @@ Authorization: Bearer access_token
 Host: graph.facebook.com
 ```
 
-and `user.fetch` returns `FbGraph::User` instance which holds user attributes and edges described "in the official document":https://developers.facebook.com/docs/graph-api/reference/v2.0/user.
+and <code>user.fetch</code> returns <code>FbGraph::User</code> instance which holds user attributes and edges described "in the official document":https://developers.facebook.com/docs/graph-api/reference/v2.0/user.
 Each attributes and edges returns "reasonable" ruby object.
 
 ```ruby
