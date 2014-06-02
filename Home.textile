@@ -11,13 +11,62 @@ FbGraph2.debug!
 ## NOTE: You can set your own logger too.
 # FbGraph2.logger = Rails.logger
 
-FbGraph::User.me('access_token').fetch
+FbGraph::User.me(ACCESS_TOKEN).fetch
 me.feed! message: 'Hello World'
 ```
 
 Since Graph API response format sometimes changes without notice, fb_graph2 might causes errors because of the change.
 If you find any such issues, open issue please. (Pull requests are GREAT!)
 
-h2. API Calls
+h2. Basic Usage
 
-TODO: coming soon..
+h3. Fetching an Object and its Edges
+
+To use fb_graph2, you shouldn't need to read its gem documents.
+Instead, it follows Facebook Graph API interface in "rubyish" way.
+
+So that once you read the official Facebook Graph API Documents, you should be able to know how to use fb_graph2 for your use-case.
+
+For example, when fetching a User object, your code would be
+
+```ruby
+user = FbGraph2::User.new('user_id').authenticate('access_token')
+user.fetch
+```
+
+and the actual API call would be
+
+```
+GET /v2.0/user_id HTTP/1.1
+Authorization: Bearer access_token
+Host: graph.facebook.com
+```
+
+and `user.fetch` returns `FbGraph::User` instance which holds user attributes and edges described {in the official document}[https://developers.facebook.com/docs/graph-api/reference/v2.0/user].
+Each attributes and edges returns "reasonable" ruby object.
+
+```ruby
+# User Attributes
+user.name     # => String
+user.email    # => String
+user.cover    # => FbGraph2::Photo
+user.hometown # => FbGraph2::Page
+
+# User Edges
+user.family  # => Array of FbGraph2::User
+user.feed    # => Array of FbGraph2::Post
+user.picture # => FbGraph2::Struct::Picture
+```
+
+You can also ask which edges are supported on the object.
+
+```ruby
+user.edges # => Array of String
+```
+
+This is the basic usage of fb_graph2.
+I hope you can "feel" how to use this gem.
+
+h2. More UseCases
+
+{Request more gem documentation}[https://github.com/nov/fb_graph2/issues]
