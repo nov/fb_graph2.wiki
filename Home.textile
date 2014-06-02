@@ -69,4 +69,8 @@ I hope you can "feel" how to use this gem.
 
 h2. More UseCases
 
+Will add more code samples & use-cases as your request.
+
+h2. Needs more help?
+
 "Request more gem documentation":https://github.com/nov/fb_graph2/issues
