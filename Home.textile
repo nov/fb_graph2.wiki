@@ -58,13 +58,20 @@ user.feed    # => Array of FbGraph2::Post
 user.picture # => FbGraph2::Struct::Picture
 ```
 
-You can also ask which edges are supported on the object.
+For supported object types, ask <code>object_classes</code> on <code>FbGraph2</code> module.
+
+```ruby
+FbGraph2.object_classes
+```
+
+For supported edge types, ask <code>edges</code> on an object instance.
 
 ```ruby
 user.edges # => Array of String
 ```
 
 This is the basic usage of fb_graph2.
+
 I hope you can "feel" how to use this gem.
 
 h2. More UseCases
