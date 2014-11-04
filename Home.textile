@@ -11,7 +11,7 @@ FbGraph2.debug!
 ## NOTE: You can set your own logger too.
 # FbGraph2.logger = Rails.logger
 
-FbGraph2::User.me(ACCESS_TOKEN).fetch
+me = FbGraph2::User.me(ACCESS_TOKEN).fetch
 me.feed! message: 'Hello World'
 ```
 
