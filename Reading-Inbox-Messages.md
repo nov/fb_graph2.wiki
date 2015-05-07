@@ -1,4 +1,4 @@
-h1. Managing Inbox/Messages
+h1. Reading Inbox/Messages
 
 h2. Get a User's Messages
 
