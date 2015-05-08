@@ -1,0 +1,9 @@
+h1. Exchanging short-lived token to long-lived token
+
+```ruby
+auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
+```
+```ruby
+auth.fb_exchange_token = YOUR_SHORT_LIVED_ACCESS_TOKEN_HERE
+auth_response = long_lived_token_auth.access_token!
+```
