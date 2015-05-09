@@ -5,6 +5,20 @@ h2. Deprecations
 FbGraph2 gem deprecated several features implemented in FbGraph gem.
 See more details [[Deprecations]].
 
+h2. Access Tokens
+
+FB provide several ways to get access tokens.
+* Using JS SDK
+* Using iOS/Android SDK
+* Raw OAuth2 Flow
+* FB iframe Apps
+
+Since each way has different security characteristics, you should understand them and decide which way is the best for your use-case.
+See more details [[Obtain Access Tokens|Obtain-Access-Tokens]].
+
+You can also extend existing access token lifetime.
+See more details [[Extending Access Token Lifetime|Extending-Access-Token-Lifetime]].
+
 h2. Debugging
 
 If you have any errors when using fb_graph2, debug actual Graph API response.
