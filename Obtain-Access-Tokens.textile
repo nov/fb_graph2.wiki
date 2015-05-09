@@ -39,7 +39,7 @@ Since it is a kind of OAuth2 implicit flow, you need to avoid [["Token Substitut
 
 There are 3 ways to avoid the attack.
 
-h3. Avoid Token Substitution Attack using Debug Token API
+h3. Debug Token API
 
 You can use Debug Token API as below.
 If this call doesn't raise any exceptions, you are safe.
@@ -49,7 +49,7 @@ auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
 auth.debug_token! 'obtained-access-token'
 ```
 
-h3. Avoid Token Substitution Attack using @GET /app@ endpoint
+h3. @GET /app@ endpoint
 
 ```ruby
 app = FbGraph2::App.app('obtained-access-token').fetch
@@ -60,7 +60,7 @@ else
 end
 ```
 
-h3. Avoid Token Substitution Attack using Extending Access Token Lifetime feature
+h3. Extending Access Token Lifetime
 
 If [[this code|Extending-Access-Token-Lifetime]] don't cause any exceptions, you are safe.
 
