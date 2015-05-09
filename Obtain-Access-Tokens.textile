@@ -66,4 +66,13 @@ If [[this code|Extending-Access-Token-Lifetime]] don't cause any exceptions, you
 
 h2. Raw OAuth2 Flow
 
+Use @rack-oauth2@ gem, @omniauth-facebook@ gem.
+Once you obtained access tokens, you can use this gem using the obtained access tokens.
+
 h2. FB iframe Apps
+
+```ruby
+auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
+signed_request = auth.from_signed_request params[:signed_request]
+signed_request.access_token
+```
