@@ -48,7 +48,7 @@ Authorization: Bearer access_token
 Host: graph.facebook.com
 ```
 
-and @user.fetch@ returns @FbGraph::User@ instance which holds user attributes and edges described "in the official document":https://developers.facebook.com/docs/graph-api/reference/v2.0/user.
+and @user.fetch@ returns @FbGraph::User@ instance which holds user attributes and edges described [[in the official document|https://developers.facebook.com/docs/graph-api/reference/v2.0/user]].
 Each attributes and edges returns "reasonable" ruby object.
 
 ```ruby
@@ -84,8 +84,8 @@ h2. More UseCases
 
 Will add more code samples & use-cases as your request.
 
-"Request more gem documentation":https://github.com/nov/fb_graph2/issues
+[[Request more gem documentation|https://github.com/nov/fb_graph2/issues]]
 
 h2. Needs more help?
 
-"Open an Issue":https://github.com/nov/fb_graph2/issues
+[[Open an Issue|https://github.com/nov/fb_graph2/issues]]

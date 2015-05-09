@@ -2,8 +2,8 @@ h1. Deprecations
 
 h2. Features deprecated in Graph API v2.0
 
-You can find which features are deprecated in Graph API v2+ here.
-https://developers.facebook.com/docs/apps/changelog/
+You can find which features are deprecated in Graph API v2+ [[in the official doc|https://developers.facebook.com/docs/apps/changelog/]].
+
 
 Probably the biggest deprecation would be FQL.
 

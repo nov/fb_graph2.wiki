@@ -1,7 +1,6 @@
 h1. Extending Access Token Lifetime
 
-Read official FB doc for this feature itself.
-https://developers.facebook.com/docs/facebook-login/access-tokens#extending
+[[Read official FB doc|https://developers.facebook.com/docs/facebook-login/access-tokens#extending]] to understand this feature itself.
 
 You can use the feature in FbGraph2 as below.
 
