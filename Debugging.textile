@@ -1,7 +1,7 @@
 h1. Debugging
 
 If you have any errors when using fb_graph2, debug actual Graph API response.
-By calling ```FbGraph2.debug!``` on top of your code, you'll see actual HTTP request & response in your console.
+By calling @FbGraph2.debug!@ on top of your code, you'll see actual HTTP request & response in your console.
 
 ```ruby
 FbGraph2.debug!
