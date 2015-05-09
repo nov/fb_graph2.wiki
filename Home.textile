@@ -1,5 +1,10 @@
 h1. fb_graph2 Wiki
 
+h2. Deprecations
+
+FbGraph2 gem deprecated several features implemented in FbGraph gem.
+See more details [[Deprecations]].
+
 h2. Debugging
 
 If you have any errors when using fb_graph2, debug actual Graph API response.

@@ -1,0 +1,28 @@
+h1. Deprecations
+
+h2. Features deprecated in Graph API v2.0
+
+You can find which features are deprecated in Graph API v2+ here.
+https://developers.facebook.com/docs/apps/changelog/
+
+Probably the biggest deprecation would be FQL.
+
+h2. Features deprecated in Graph API v2.1+
+
+When I'm implementing new features, basically I'm not adding deprecated version of it in the latest Graph API.
+
+`Comment#reply!` is one such example.
+After Graph API v2.1, `Comment#comment!` is available for comment replies too.
+Developers who can't upgrade to v2.1 can't get comment reply feature, but I can't imagine any reason not to upgrade to v2.1.
+
+Continuing to follow the latest Graph API version is recommended.
+
+h2. Marketing API
+
+Since I'm not familiar with Marketing API, I'm not going to continue to support it in FbGraph2 gem.
+I hope someone else implements separated gem for it.
+
+h2. Several Exception Classes
+
+Several exception classes are removed.
+Since FB Graph API itself returns proper HTTP error status code now, current exception classes in FbGraph2 should be enough.
