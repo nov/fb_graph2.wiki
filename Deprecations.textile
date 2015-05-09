@@ -11,8 +11,8 @@ h2. Features deprecated in Graph API v2.1+
 
 When I'm implementing new features, basically I'm not adding deprecated version of it in the latest Graph API.
 
-```Comment#reply!``` is one such example.
-After Graph API v2.1, ```Comment#comment!``` is available for comment replies too.
+@Comment#reply!@ is one such example.
+After Graph API v2.1, @Comment#comment!@ is available for comment replies too.
 Developers who can't upgrade to v2.1 can't get comment reply feature, but I can't imagine any reason not to upgrade to v2.1.
 
 Continuing to follow the latest Graph API version is recommended.

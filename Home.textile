@@ -48,7 +48,7 @@ Authorization: Bearer access_token
 Host: graph.facebook.com
 ```
 
-and <code>user.fetch</code> returns <code>FbGraph::User</code> instance which holds user attributes and edges described "in the official document":https://developers.facebook.com/docs/graph-api/reference/v2.0/user.
+and @user.fetch@ returns @FbGraph::User@ instance which holds user attributes and edges described "in the official document":https://developers.facebook.com/docs/graph-api/reference/v2.0/user.
 Each attributes and edges returns "reasonable" ruby object.
 
 ```ruby
@@ -64,13 +64,13 @@ user.feed    # => Array of FbGraph2::Post
 user.picture # => FbGraph2::Struct::Picture
 ```
 
-For supported object types, ask <code>object_classes</code> on <code>FbGraph2</code> module.
+For supported object types, ask @object_classes@ on @FbGraph2@ module.
 
 ```ruby
 FbGraph2.object_classes
 ```
 
-For supported edge types, ask <code>edges</code> on an object instance.
+For supported edge types, ask @edges@ on an object instance.
 
 ```ruby
 user.edges # => Array of String
