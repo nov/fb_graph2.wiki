@@ -6,7 +6,7 @@ https://developers.facebook.com/docs/facebook-login/access-tokens#extending
 You can use the feature in FbGraph2 as below.
 
 ```ruby
-client = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
-client.fb_exchange_token = YOUR_SHORT_LIVED_ACCESS_TOKEN_HERE
-access_token = client.access_token!
+auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
+auth.fb_exchange_token = YOUR_SHORT_LIVED_ACCESS_TOKEN_HERE
+access_token = auth.access_token!
 ```

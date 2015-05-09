@@ -2,6 +2,37 @@ h1. Obtain Access Tokens
 
 h2. JS SDK
 
+JS SDK is the most common & easy-to-use tool to implement FB login flow on Web sites.
+For JS SDK usage, read the official FB documentation.
+https://developers.facebook.com/docs/facebook-login/login-flow-for-web
+
+In @FB.init()@ call, you need to set @cookie@ option @true@ to parse FB session in your server side (aka ruby world).
+
+```javascript
+FB.init({
+  appId      : '{your-app-id}',
+  cookie     : true, // This is MUST.
+  xfbml      : true,
+  version    : 'v2.3'
+});
+```
+
+Once you get a FB session (a.k.a. "signed request"), you can parse signed cookie provided by JS SDK and obtain an access token using this gem as below.
+In @FbGraph2::Auth#from_cookie@, this gem exchange @code@ included in the singed cookie with an access token, so this is a kind of OAuth2 code flow.
+
+```ruby
+auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
+signed_request = auth.from_cookie cookies
+signed_request.access_token
+```
+
+JS SDK also provide an access token on client side (a kind of OAuth2 implicit flow), but I don't recommend to use it on server side because of 2 reasons.
+
+1. Access tokens obtained on client side are short-lived (5 min), ones obtained on server side are long-lived (6 months)
+2. Sending access tokens obtained via implicit flow to server side often causes [["Token Substitution Attack"|http://tools.ietf.org/html/draft-ietf-oauth-v2-threatmodel-08#section-4.4.1.13]]. Code flow is always better from security point of view.
+
+If JS SDK doesn't match your use-case, raw OAuth2 flow can be an alternative.
+
 h2. iOS/Android SDK
 
 h2. Raw OAuth2 Flow
