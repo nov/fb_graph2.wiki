@@ -66,8 +66,12 @@ If [[this code|Extending-Access-Token-Lifetime]] don't cause any exceptions, you
 
 h2. Raw OAuth2 Flow
 
-Use @rack-oauth2@ gem, @omniauth-facebook@ gem.
-(@FbGraph2::Auth@ is a sub-class of @Rack::OAuth2::Client@)
+Use [[rack-oauth2 gem|https://github.com/nov/rack-oauth2]], [[omniauth-facebook gem|https://github.com/mkdynamic/omniauth-facebook]] etc.
+Since @FbGraph2::Auth@ is a sub-class of @Rack::OAuth2::Client@, you can use it [[as described in rack-oauth2 documentation|https://github.com/nov/rack-oauth2/wiki]].
+
+Using @rack-oauth2@ gem, don't forget to verify @state@ parameter described in RFC 6749.
+It's MUST when using OAuth2 for authentication purpose to avoid CSRF attacks.
+@omniauth-facebook@ does CSRF protection by itself.
 
 Once you obtained access tokens, you can use this gem using the obtained access tokens.
 
