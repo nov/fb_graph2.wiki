@@ -8,4 +8,5 @@ You can use the feature in FbGraph2 as below.
 auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
 auth.fb_exchange_token = YOUR_SHORT_LIVED_ACCESS_TOKEN_HERE
 access_token = auth.access_token!
+# returns an instance of https://github.com/nov/rack-oauth2/blob/master/lib/rack/oauth2/access_token/legacy.rb
 ```
