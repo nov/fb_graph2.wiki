@@ -17,7 +17,7 @@ FB.init({
 ```
 
 Once you get a FB session (a.k.a. "signed request"), you can parse signed cookie provided by JS SDK and obtain an access token using this gem as below.
-In @FbGraph2::Auth#from_cookie@, this gem exchange @code@ included in the singed cookie with an access token, so this is a kind of OAuth2 code flow.
+In @FbGraph2::Auth#from_cookie@, this gem exchange @code@ included in the signed cookie with an access token, so this is a kind of OAuth2 code flow.
 
 ```ruby
 auth = FbGraph2::Auth.new(FACEBOOK_APP_ID, FACEBOOK_APP_SECRET)
