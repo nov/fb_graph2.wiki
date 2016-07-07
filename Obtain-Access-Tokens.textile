@@ -75,6 +75,11 @@ It's MUST when using OAuth2 for authentication purpose to avoid CSRF attacks.
 
 Once you obtained access tokens, you can use this gem using the obtained access tokens.
 
+```
+auth = FbGraph2::Auth.new(facebook_app_id, facebook_secret_key)
+auth.access_token!
+```
+
 h2. FB iframe Apps
 
 ```ruby
